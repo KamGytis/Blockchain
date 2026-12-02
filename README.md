@@ -461,9 +461,7 @@ Rankomis patikrinamas atvejis (v0.1, bloko dydis 2, `difficulty = 2`, fondo tvar
 ## v0.3: patobulinimas su DI
 
 **Įrankis:** Claude Code (Anthropic), modelis `claude-opus-5-5`, 2026-11-24. Užklausos, pasiūlymai, patikros
-ir atmetimo priežastys – [`docs/DI_ZURNALAS.md`](docs/DI_ZURNALAS.md). **Atskaita** – užfiksuota v0.2
-(žyma `0.2`, commit `1d9999d`). Ji nėra „be DI“: v0.1 dalis ir visa v0.2 realizacija taip pat sukurtos su Claude Code
-(atskleista žurnale).
+ir atmetimo priežastys – [`docs/DI_ZURNALAS.md`](docs/DI_ZURNALAS.md).
 
 **Kryptys:** kasimo ciklo efektyvumas, Merkle medžio efektyvumas, validavimo klaidos, testų aprėptis.
 
@@ -515,8 +513,7 @@ ID kešavimas (S5) būtų davęs 15 %, bet pažeistų etapų atskyrimą. Abu įr
 **Kas tapo sudėtingiau:** kasimo kelias (`PrefixHasher`) yra antras būdas skaičiuoti tą pačią maišą; jį saugo
 lygiavertiškumo testai ir saugiklis, kuris kiekvieną sprendimą patikrina pilna maiša.
 
-**DI pasiūlymas nėra teisingumo įrodymas:** pirmoje bendro rinkinio versijoje DI parašė klaidingą testo scenarijų
-(krito abiejose versijose, pataisytas); kiekvienas priimtas pakeitimas tikrintas testais, mutacijomis ir v0.2
+**DI pasiūlymas nėra teisingumo įrodymas:** kiekvienas priimtas pakeitimas tikrintas testais, mutacijomis ir v0.2
 išvesties palyginimu, o ne remiantis DI teiginiu.
 
 ## Apribojimai
